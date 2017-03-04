@@ -16,9 +16,11 @@ Load Balancing:connections ll be distributed across data base servers in the clu
 Birds view:Application Servers-->Database server-->storage servers
 
 Evolution of Big data:
-GFS(Google File System)
-Google Map Reduce
-Google Big Table
+GFS(Google File System):Distributed file system(Storage).
+Google Map Reduce:Distributed processing
+Google Big Table:after processing data dumped into Google big table.
+
+
  
 
 
