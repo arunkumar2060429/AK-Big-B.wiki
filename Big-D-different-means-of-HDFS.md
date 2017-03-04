@@ -13,6 +13,8 @@ fault tolerence:if any of the hard disk fails,still data base server can access 
 
 Load Balancing:connections ll be distributed across data base servers in the cluster.
 
+Birds view:Application Servers-->Database server-->storage servers
+
 
 
 
