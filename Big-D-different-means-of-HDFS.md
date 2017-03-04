@@ -84,6 +84,7 @@ Mongo DB
 
 Hbase and Casandra based on Key,Value pair.for Grouping,Aggregation etc java code needs to be written.
 Mongo DB is better than Hbase,Cassandra for the development perspective.
+facebook messenger deveoped using Hbase
 
 
 
