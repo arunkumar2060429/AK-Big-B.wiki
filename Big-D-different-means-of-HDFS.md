@@ -39,6 +39,14 @@ Analytics and visualization
 -Sentiment Analysis
 -Statistical Analysis
 -Machine Learning and Natural Language Processing.
+Big Data Eco system -Advantages
+-Distributed Storage
+-Distributed Computing/Processing
+  Code Goes to the data
+-Scalability
+-Low Cost Hardware
+-Low Licensing Cost
+
 
 
 
