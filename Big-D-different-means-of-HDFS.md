@@ -15,6 +15,14 @@ Load Balancing:connections ll be distributed across data base servers in the clu
 
 Birds view:Application Servers-->Database server-->storage servers
 
+Evolution of Big data:
+GFS(Google File System)
+Google Map Reduce
+Google Big Table
+ 
+
+
+
 
 
 
