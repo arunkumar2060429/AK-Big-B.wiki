@@ -42,7 +42,7 @@ Analytics and visualization
 Big Data Eco system -Advantages
 -Distributed Storage
 -Distributed Computing/Processing
-  Code Goes to the data
+  Code Goes to the data(Data Locality)
 -Scalability
 -Low Cost Hardware
 -Low Licensing Cost
