@@ -63,17 +63,25 @@ HBase
 ETL
   -Map reduce,Hive/Pig Sqoop etc.
    Hive/Pig/Sqoop leverages Mapreduce,whatever be the code you write that will be compiled into java based mapreducing.
-Reporting
+Reporting:for realtime reporting impala/Hbase can be used.
   -Hive(Batch)
   -Impala/Presto(Real time)
 Analytics API
   -Map Reduce
   -Other Frameworks
 Miscellaneous/Complementary tools
-  -Zoo Keeper
-  -Oozie
-  -Chef/Puppet
+  -Zoo Keeper(coordination services for master)
+  -Oozie(Workflow/scheduler)
+  -Chef/Puppet(automation for administrators)
   -Vendor Specific Management tools(Cloud-era Manager,Horton-works Ambari etc)
+
+****## No Sql Eco System:****
+Google Big Table
+Amazon DynamoDB
+Apache HBase
+Apache Casandra
+Mongo DB
+
 
 
 
