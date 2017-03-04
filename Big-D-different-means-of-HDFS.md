@@ -8,6 +8,9 @@ Storage is physically separated from servers.
 Storage Cluster:will have hard disks and pools can be created with the help hard disks.storage cluster is connected to network switch
 
 storage cluster is connected to data base servers through network switch
+high availability:if one of the database is down in the server,still application can access other data base server.
+fault tolerence:if any of the hard disk fails,still data base server can access other hard disks,since mutiple copies are availble.
+
 
 
 
