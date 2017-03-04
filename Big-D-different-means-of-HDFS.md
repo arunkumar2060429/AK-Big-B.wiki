@@ -75,12 +75,15 @@ Miscellaneous/Complementary tools
   -Chef/Puppet(automation for administrators)
   -Vendor Specific Management tools(Cloud-era Manager,Horton-works Ambari etc)
 
-****## No Sql Eco System:****
+****# No Sql Eco System:****
 Google Big Table
-Amazon DynamoDB(Similar to Google Bug Table).
-Apache HBase----Based on Google Big Table Hbase shapedup
-Apache Casandra--people came out of Amazon and develpoed Casandra.Facebook using it now.Casandra(hybrid i.e Hbase + Dynamo DB)
+Amazon Dynamo Db(Similar to Google Bug Table).
+Apache H-Base----Based on Google Big Table Hbase shaped up
+Apache Casandra--people came out of Amazon and developed Casandra.Facebook using it now.Casandra(hybrid i.e Hbase + Dynamo DB).
 Mongo DB
+
+Hbase and Casandra based on Key,Value pair
+
 
 
 
