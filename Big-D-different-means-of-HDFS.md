@@ -47,9 +47,18 @@ Big Data Eco system -Advantages
 -Low Licensing Cost
 
 Evolution of Hadoop Eco system :After Google was successful,they have published White Papers.
-GFS to HDFS
-Google Map-reduce to Hadoop Map Reduce
-Big Table to H-Base
+* 1. GFS to HDFS
+* 2. Google Map-reduce to Hadoop Map Reduce
+* 3. Big Table to H-Base
+
+use cases that can be addressed using Hadoop eco system
+* ETL
+* Real time reporting
+* Batch Reporting
+* Operational but not transnational
+
+
+
 
 
 
