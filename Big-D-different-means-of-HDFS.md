@@ -62,6 +62,7 @@ use cases that can be addressed using Hadoop eco system
 HBase
 ETL
   -Map reduce,Hive/Pig Sqoop etc.
+   Hive/Pig/Sqoop leverages Mapreduce,whatever be the code you write that will be compiled into java based mapreducing.
 Reporting
   -Hive(Batch)
   -Impala/Presto(Real time)
