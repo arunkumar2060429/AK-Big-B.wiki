@@ -96,7 +96,7 @@ Analytics and visualisation:
 Use Cases that can be addressed:
 * Statistical Analysis
 * Machine learning and Natural language Processing.
-* Conventional Reporting
+* Conventional Reporting(BO,Cognos,Microstrategy)
 Eco System Tools:
 -Datameer
 -Tableau
