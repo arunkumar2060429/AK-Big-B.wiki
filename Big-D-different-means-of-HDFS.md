@@ -108,6 +108,17 @@ Eco System Tools:
 * for every campaign email have to be pushed to all customers.
 * customer have to be uniquely identified to avoid sending multiple coupons to same recipient. 
 
+#  Use case(Email Campaign):Big Data eco System:
+Storage
+-Distributed Storage(HDFS,CFS,GFS etc).
+-Processing
+-Operational(Hbase,Cassandra)
+Data storage is operational - for example customers might have to stored in realtime.
+#Batch(Map Reduce,Hive/Pig)
+* Email campaigning is Batch
+* Map reduce can be integrated with Email Notification to push the campaigning
+* customer vaidation can be done in batch. 
+
 
 
 
