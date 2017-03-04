@@ -102,6 +102,14 @@ Eco System Tools:
 -Tableau
 -R(in memory statistical analytics tool)
 
+# Use case(Email Campaign):
+Customer data needs to be stored real time
+customer data can be hundreds of millions.
+for every campaign email have to be pushed to all customers.
+customer have to be uniquely identified to avoid sending multiple coupons to same recipient. 
+
+
+
 
 
 
