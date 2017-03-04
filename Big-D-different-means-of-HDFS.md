@@ -1,7 +1,6 @@
 # Welcome to the AK-Big-B wiki!
 Big Data introduction:
-Refrence 👍  https://www.youtube.com/watch?v=bFFFiu8ZMqI&list=PLf0swTFhTI8o6LURHy7u3YIBC3FnuZIdP&index=2
-
+Source: 👍  itversity.
 Current Architecture: Standardization and consolidation is happening with the hardware(Server,storage,network) to cut down the costs.
 
 Storage is physically separated from servers.
@@ -18,7 +17,7 @@ Birds view:Application Servers-->Database server-->storage servers
 Evolution of Big data:
 GFS(Google File System):Distributed file system(Storage).
 Google Map Reduce:Distributed processing
-Google Big Table:after processing data dumped into Google big table.
+Google Big Table:after processing data dumped into Google big table and it will be used for indexing and searching.
 
 Characteristics of Big data:
 Volume
@@ -43,9 +42,12 @@ Big Data Eco system -Advantages
 -Distributed Storage
 -Distributed Computing/Processing
   Code Goes to the data(Data Locality)
--Scalability
+-Scalability(Linear)
 -Low Cost Hardware
 -Low Licensing Cost
+
+
+
 
 
 
