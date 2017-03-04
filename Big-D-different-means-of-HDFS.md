@@ -86,11 +86,22 @@ Hbase and Casandra based on Key,Value pair.for Grouping,Aggregation etc java cod
 Mongo DB is better than Hbase,Cassandra for the development perspective.
 facebook messenger deveoped using Hbase
 
-Use cases that can be addressed using no-SQL eco system:
-Operational but not transnational.
-Complements conventional RDBMS System
-no-SQL is generally not a substitute for transnational system
-Facebook messenger is impelmented using Hbase
+# Use cases that can be addressed using no-SQL eco system:
+* Operational but not transnational.
+* Complements conventional RDBMS System
+* no-SQL is generally not a substitute for transnational system
+* Facebook messenger is implemented using Hbase.
+
+Analytics and visualisation:
+Use Cases that can be addressed:
+* Statistical Analysis
+* Machine learning and Natural language Processing.
+* Conventional Reporting
+Eco System Tools:
+-Datameer
+-Tableau
+-R(in memory statistical analytics tool)
+
 
 
 
