@@ -20,6 +20,11 @@ GFS(Google File System):Distributed file system(Storage).
 Google Map Reduce:Distributed processing
 Google Big Table:after processing data dumped into Google big table.
 
+Characteristics of Big data:
+Volume
+Variety
+Velocity
+
 
  
 
