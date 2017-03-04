@@ -82,7 +82,8 @@ Apache H-Base----Based on Google Big Table Hbase shaped up
 Apache Casandra--people came out of Amazon and developed Casandra.Facebook using it now.Casandra(hybrid i.e Hbase + Dynamo DB).
 Mongo DB
 
-Hbase and Casandra based on Key,Value pair
+Hbase and Casandra based on Key,Value pair.for Grouping,Aggregation etc java code needs to be written.
+Mongo DB is better than Hbase,Cassandra for the development perspective.
 
 
 
