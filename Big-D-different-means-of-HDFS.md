@@ -9,7 +9,9 @@ Storage Cluster:will have hard disks and pools can be created with the help hard
 
 storage cluster is connected to data base servers through network switch
 high availability:if one of the database is down in the server,still application can access other data base server.
-fault tolerence:if any of the hard disk fails,still data base server can access other hard disks,since mutiple copies are availble.
+fault tolerence:if any of the hard disk fails,still data base server can access other hard disks,since mutiple copies are available.
+
+Load Balancing:connections ll be distributed across data base servers in the cluster.
 
 
 
