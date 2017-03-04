@@ -77,9 +77,9 @@ Miscellaneous/Complementary tools
 
 ****## No Sql Eco System:****
 Google Big Table
-Amazon DynamoDB
-Apache HBase
-Apache Casandra
+Amazon DynamoDB(Similar to Google Bug Table).
+Apache HBase----Based on Google Big Table Hbase shapedup
+Apache Casandra--people came out of Amazon and develpoed Casandra.Facebook using it now.Casandra(hybrid i.e Hbase + Dynamo DB)
 Mongo DB
 
 
