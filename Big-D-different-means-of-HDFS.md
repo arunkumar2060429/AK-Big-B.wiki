@@ -57,9 +57,9 @@ use cases that can be addressed using Hadoop eco system
 * Batch Reporting
 * Operational but not transnational
 
-Hadoop eco system tools/landscape:
-operational and real time data integration
-  -HBase
+# Hadoop eco system tools/landscape:
+# operational and real time data integration
+HBase
 ETL
   -Map reduce,Hive/Pig Sqoop etc.
 Reporting
