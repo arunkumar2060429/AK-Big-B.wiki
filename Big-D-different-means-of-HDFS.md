@@ -25,6 +25,22 @@ Volume
 Variety
 Velocity
 
+Big Data Eco System:
+Batch-Hadoop Eco system:
+-Map Reduce
+-Hive/Pig
+-Sqoop
+Operational(but not transnational)--No SQL Ecosystem
+-Cassandra
+-Hbase
+-Mongo DB
+
+Analytics and visualization
+-Sentiment Analysis
+-Statistical Analysis
+-Machine Learning and Natural Language Processing.
+
+
 
  
 
