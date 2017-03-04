@@ -42,9 +42,15 @@ Big Data Eco system -Advantages
 -Distributed Storage
 -Distributed Computing/Processing
   Code Goes to the data(Data Locality)
--Scalability(Linear)
+-Scalbility(Linear)
 -Low Cost Hardware
 -Low Licensing Cost
+
+Evolution of Hadoop Eco system :After Google was successful,they have published White Papers.
+GFS to HDFS
+Google Map-reduce to Hadoop Map Reduce
+Big Table to H-Base
+
 
 
 
