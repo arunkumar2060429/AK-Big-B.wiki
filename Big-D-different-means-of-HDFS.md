@@ -57,6 +57,24 @@ use cases that can be addressed using Hadoop eco system
 * Batch Reporting
 * Operational but not transnational
 
+Hadoop eco system tools/landscape:
+operational and real time data integration
+  -HBase
+ETL
+  -Map reduce,Hive/Pig Sqoop etc.
+Reporting
+  -Hive(Batch)
+  -Impala/Presto(Real time)
+Analytics API
+  -Map Reduce
+  -Other Frameworks
+Miscellaneous/Complementary tools
+  -Zoo Keeper
+  -Oozie
+  -Chef/Puppet
+  -Vendor Specific Management tools(Cloud-era Manager,Horton-works Ambari etc)
+
+
 
 
 
