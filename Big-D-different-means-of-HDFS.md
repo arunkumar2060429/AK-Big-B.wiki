@@ -126,11 +126,11 @@ Realtime/Batch Data integration
 -Flume(to get data from logs)
 -Use Hbase Layer
 ETL
--Leverage mapreducing capabilities
--sqoop to get data from relational db's
--Hive/Pig-To process/transform data from as per reporting requirements
-Reporting/Visulaization:
--Reporting can be done either directly from Hadoop / seperate data base.
+* -Leverage mapreducing capabilities
+* -sqoop to get data from relational db's
+* -Hive/Pig-To process/transform data from as per reporting requirements
+* Reporting/Visulaization:
+* -Reporting can be done either directly from Hadoop / seperate data base.
 
 
 
