@@ -119,6 +119,19 @@ Data storage is operational - for example customers might have to stored in real
 * Map reduce can be integrated with Email Notification to push the campaigning
 * customer vaidation can be done in batch. 
 
+# Big Data Eco System:
+ODS and EDW can be shared on the same hadoop cluster.
+
+Realtime/Batch Data integration
+-Flume(to get data from logs)
+-Use Hbase Layer
+ETL
+-Leverage mapreducing capabilities
+-sqoop to get data from relational db's
+-Hive/Pig-To process/transform data from as per reporting requirements
+Reporting/Visulaization:
+-Reporting can be done either directly from Hadoop / seperate data base.
+
 
 
 
