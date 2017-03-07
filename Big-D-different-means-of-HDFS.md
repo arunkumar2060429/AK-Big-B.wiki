@@ -19,39 +19,39 @@ Birds view:Application Servers-->Database server-->storage servers
 * Google Map Reduce:Distributed processing
 * Google Big Table:after processing data dumped into Google big table and it will be used for indexing and searching.
 
-Characteristics of Big data:
-Volume
-Variety
-Velocity
+# Characteristics of Big data:
+* Volume
+* Variety
+* Velocity
 
-Big Data Eco System:
-Batch-Hadoop Eco system:
--Map Reduce
--Hive/Pig
--Sqoop
-Operational(but not transnational)--No SQL Ecosystem
--Cassandra
--Hbase
--Mongo DB
+# Big Data Eco System:
+* Batch-Hadoop Eco system:
+* -Map Reduce
+* -Hive/Pig
+* -Sqoop
+* Operational(but not transnational)--No SQL Ecosystem
+* -Cassandra
+* -Hbase
+* -Mongo DB
 
-Analytics and visualization
--Sentiment Analysis
--Statistical Analysis
--Machine Learning and Natural Language Processing.
-Big Data Eco system -Advantages
--Distributed Storage
--Distributed Computing/Processing
-  Code Goes to the data(Data Locality)
--Scalbility(Linear)
--Low Cost Hardware
--Low Licensing Cost
+# Analytics and visualization
+* -Sentiment Analysis
+* -Statistical Analysis
+* -Machine Learning and Natural Language Processing.
+* Big Data Eco system -Advantages
+* -Distributed Storage
+* -Distributed Computing/Processing
+*   Code Goes to the data(Data Locality)
+* -Scalbility(Linear)
+* -Low Cost Hardware
+* -Low Licensing Cost
 
-Evolution of Hadoop Eco system :After Google was successful,they have published White Papers.
+# Evolution of Hadoop Eco system :After Google was successful,they have published White Papers.
 * 1. GFS to HDFS
 * 2. Google Map-reduce to Hadoop Map Reduce
 * 3. Big Table to H-Base
 
-use cases that can be addressed using Hadoop eco system
+# use cases that can be addressed using Hadoop eco system
 * ETL
 * Real time reporting
 * Batch Reporting
