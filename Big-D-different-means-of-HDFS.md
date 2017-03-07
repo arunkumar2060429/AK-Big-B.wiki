@@ -1,14 +1,15 @@
 # Welcome to the AK-Big-B wiki!
 Big Data introduction:
 Source: 👍  itversity.
-Current Architecture: Standardization and consolidation is happening with the hardware(Server,storage,network) to cut down the costs.
+# Current Architecture:
+*  Standardization and consolidation is happening with the hardware(Server,storage,network) to cut down the costs.
 
-Storage is physically separated from servers.
-Storage Cluster:will have hard disks and pools can be created with the help hard disks.storage cluster is connected to network switch
+* Storage is physically separated from servers.
+* Storage Cluster:will have hard disks and pools can be created with the help hard disks.storage cluster is connected to network switch
 
-storage cluster is connected to data base servers through network switch
-high availability:if one of the database is down in the server,still application can access other data base server.
-fault tolerence:if any of the hard disk fails,still data base server can access other hard disks,since mutiple copies are available.
+* storage cluster is connected to data base servers through network switch
+* high availability:if one of the database is down in the server,still application can access other data base server.
+* fault tolerence:if any of the hard disk fails,still data base server can access other hard disks,since mutiple copies are available.
 
 Load Balancing:connections ll be distributed across data base servers in the cluster.
 
