@@ -60,28 +60,28 @@ Birds view:Application Servers-->Database server-->storage servers
 
 # Hadoop eco system tools/landscape:
 # operational and real time data integration
-HBase
-ETL
-  -Map reduce,Hive/Pig Sqoop etc.
-   Hive/Pig/Sqoop leverages Mapreduce,whatever be the code you write that will be compiled into java based mapreducing.
-Reporting:for realtime reporting impala/Hbase can be used.
-  -Hive(Batch)
-  -Impala/Presto(Real time)
-Analytics API
-  -Map Reduce
-  -Other Frameworks
-Miscellaneous/Complementary tools
-  -Zoo Keeper(coordination services for master)
-  -Oozie(Workflow/scheduler)
-  -Chef/Puppet(automation for administrators)
-  -Vendor Specific Management tools(Cloud-era Manager,Horton-works Ambari etc)
+* HBase
+* ETL
+*   -Map reduce,Hive/Pig Sqoop etc.
+*    Hive/Pig/Sqoop leverages Mapreduce,whatever be the code you write that will be compiled into java based mapreducing.
+* Reporting:for realtime reporting impala/Hbase can be used.
+*   -Hive(Batch)
+*   -Impala/Presto(Real time)
+* Analytics API
+*   -Map Reduce
+*   -Other Frameworks
+* Miscellaneous/Complementary tools
+*   -Zoo Keeper(coordination services for master)
+*   -Oozie(Workflow/scheduler)
+*   -Chef/Puppet(automation for administrators)
+*   -Vendor Specific Management tools(Cloud-era Manager,Horton-works Ambari etc)
 
 ****# No Sql Eco System:****
-Google Big Table
-Amazon Dynamo Db(Similar to Google Bug Table).
-Apache H-Base----Based on Google Big Table Hbase shaped up
-Apache Casandra--people came out of Amazon and developed Casandra.Facebook using it now.Casandra(hybrid i.e Hbase + Dynamo DB).
-Mongo DB
+* Google Big Table
+* Amazon Dynamo Db(Similar to Google Bug Table).
+* Apache H-Base----Based on Google Big Table Hbase shaped up
+* Apache Casandra--people came out of Amazon and developed Casandra.Facebook using it now.Casandra(hybrid i.e Hbase + Dynamo DB).
+* Mongo DB
 
 Hbase and Casandra based on Key,Value pair.for Grouping,Aggregation etc java code needs to be written.
 Mongo DB is better than Hbase,Cassandra for the development perspective.
