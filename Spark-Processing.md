@@ -107,3 +107,18 @@ pyspark.sql import HiveContext
 * spark-submit --master yarn
 
 
+# CCA - Pyspark - Reading and Saving Text Files
+
+Load data from HDFS and write back to HDFS
+# Load data from HDFS and storing results back to HDFS using Spark
+* by default it tries to read data from HDFS
+* from pyspark import SparkContext
+* dataRDD = sc.textFile("/user/cloudera/sqoop_import/departments")
+* for line in dataRDD.collect():
+*     print(line)
+* print(dataRDD.count())
+
+* dataRDD.saveAsTextFile("/user/cloudera/pyspark/departments")
+
+# Pyspark - Reading and Saving Sequence Files
+
