@@ -64,5 +64,12 @@ sc.textFile("/user/hive/warehouse/retail_ods.db/departments").collect().foreach(
 * then execute the sql commands:show databases;
 * show tables;
 
+## running spark sql using HiveContext.
+pyspark.sql import HiveContext
+
+we can also connect remote data base using JDBC
+to find the appropiate jar--->sudo find / -name "mysql-connector*.jar",we can use /usr/share/java/mysql--connector-java.jar"
+
+
 
 
