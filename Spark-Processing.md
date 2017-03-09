@@ -73,3 +73,5 @@ to find the appropiate jar--->sudo find / -name "mysql-connector*.jar",we can us
 
 
 
+
+
