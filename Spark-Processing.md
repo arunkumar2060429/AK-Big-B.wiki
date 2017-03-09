@@ -46,5 +46,23 @@ but to run with out issues,run with commenting the following lines
 
 sc.textFile("/user/hive/warehouse/retail_ods.db/departments").collect().foreach(println)
 
+# to run pyspark
+* bin/pyspark --master local
+
+* change the following settings as well file(/home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/conf/spark-env.sh
+* export SPARK_HOME=/home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/
+
+* Command to test"
+* for recs in sc.textFile("/user/hive/warehouse/retail_ods.db/departments").collect():
+* 	print(recs)
+
+* in later version many versions ben introduced
+
+
+* bin/spark-sql
+
+* then execute the sql commands:show databases;
+* show tables;
+
 
 
