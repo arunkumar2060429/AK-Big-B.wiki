@@ -67,9 +67,15 @@ sc.textFile("/user/hive/warehouse/retail_ods.db/departments").collect().foreach(
 ## running spark sql using HiveContext.
 pyspark.sql import HiveContext
 
-we can also connect remote data base using JDBC
-to find the appropiate jar--->sudo find / -name "mysql-connector*.jar",we can use /usr/share/java/mysql--connector-java.jar"
+# **we can also connect remote data base using JDBC**
+* to find the appropiate jar--->sudo find / -name "mysql-connector*.jar",we can use /usr/share/java/mysql--connector-java.jar"
 
+
+# from pyspark.sql import HiveContext
+* sqlContext = HiveContext(sc)--sc is spark context
+* depts = sqlContext.sql("select * from departments")----depts is rdd here
+* for rec in depts.collect():
+*   print(rec)
 
 
 
