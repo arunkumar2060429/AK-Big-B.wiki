@@ -30,14 +30,14 @@
 * cp -rf /etc/spark/conf/* .
 
 # so that spark-shall can run,but all these files have refrences to older version since copied from other dir
-*  vi spark-defaults.conf
+*  vi **spark-defaults.conf**
 * update the following
-* spark.yarn.jar=local:/home/cloudera/Downloads/spark-1.4.0-bin-hadoop2.4/lib/spark-assembly-1.2.1-hadoop2.4.0.jar
+* spark.yarn.jar=local:/home/cloudera/Downloads/spark-1.4.0-bin-hadoop2.4/lib/**spark-assembly-1.2.1-hadoop2.4.0.jar**
 * i.e cd /home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/lib/spark-assembly-1.2.1-hadoop2.4.0.jar
 
-# vi classpath
+# vi** classpath**
 * #/usr/lib/hadoop-yarn/lib/spark-1.6.0-cdh5.8.0-yarn-shuffle.jar replace with
-* /home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/lib/spark-1.2.1-yarn-shuffle.jar
+* /home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/lib/**spark-1.2.1-yarn-shuffle.jar**
 
 *  before starting spark,we need to make sure spark service is down in cloudera manager
 *  thn run bin/spark-shell --master local
@@ -46,8 +46,8 @@ but to run with out issues,run with commenting the following lines
 
 sc.textFile("/user/hive/warehouse/retail_ods.db/departments").collect().foreach(println)
 
-# to run pyspark
-* bin/pyspark --master local
+**# to run pyspark**
+*** bin/pyspark --master local**
 
 * change the following settings as well file(/home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/conf/spark-env.sh
 * export SPARK_HOME=/home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/
