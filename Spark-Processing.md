@@ -15,5 +15,19 @@
 * sqlContext.sql(select * from departments).collect().foreach(printlin)---it gets all the records from Hive metastore and prints the records
 * sqlContext.sql(select * from departments).count()
 
+# Hadoop Certification - CCA - Setup Spark 1.2.1(2.1.0) on Quickstart VM
+
+## search for spark 1.2.0 download and prebuilt for hadoop 2.1.0.
+* file will be downloaded /home/cloudera/Downloads
+* tar xzf spar tar file
+* cd /home/cloudera/Downloads/spark-2.1.0-bin-hadoop2.7/conf---you will nt see any config file here,so conf file to be created
+
+* from here if you start sparkshell-->it wont launch propperly since it cant access files
+ once downloaded ,we need to create conference file.
+*  cd /home/cloudera/Downloads/spark-2.1.0-bin-hadoop2.7/
+*  bin/spark-shell-->to launh spark from downloaded version dir i.e 
+* copy all the files from /etc/spark/ to home/cloudera/Downloads/spark-1.2.1-bin-hadoop2.4/conf
+* cp -rf /etc/spark/conf/* .
+
 
 
