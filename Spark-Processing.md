@@ -5,7 +5,7 @@
 
 ## * to launch sqlcontext with hive support:
 
-* under etc/hive/conf there is file called xml
+* under etc/hive/conf there is file called hive-site.xml7/
 * create a softlink for this file with the below command in spark conf dir
 * sudo ln -s /etc/hive/conf/hive-site.xml /etc/spark/conf/hive-site.xml
 * view /etc/spark/conf/hive-site.xml
