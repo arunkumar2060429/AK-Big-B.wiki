@@ -3,7 +3,7 @@
 
 # To Launch spark-shell with scala context,hive context,sqlContext.
 
-* to launch sqlcontext with hive support:
+## * to launch sqlcontext with hive support:
 
 * under etc/hive/conf there is file called xml
 * create a softlink for this file with the below command in spark conf dir
