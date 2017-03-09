@@ -77,6 +77,17 @@ pyspark.sql import HiveContext
 * for rec in depts.collect():
 *   print(rec)
 
+# from pyspark.sql import SQLContext
+* mysql-connector-java.jar needs to be searched(find / -name "mysql-connector-java.jar")
+* pyspark --driver-class-path /usr/share/java/mysql-connector-java.jar
+* os.environ['SPARK_CLASSPATH'] = "/usr/share/java/mysql-connector-java.jar"
+* from pyspark.sql import SQLContext
+* sqlContext = SQLContext(sc)
+* jdbcurl = "jdbc:mysql://quickstart.cloudera:3306/retail_db?user=retail_dba&password=cloudera"
+* df = sqlContext.load(source="jdbc", url=jdbcurl, dbtable="departments")
+* for rec in df.collect():
+*  print(rec)
+* df.count()
 
 
 
